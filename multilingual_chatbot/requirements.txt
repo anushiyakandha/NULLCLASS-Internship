@@ -1,0 +1,24 @@
+Requirements Mapping
+Task:
+
+Extend the existing chatbot to support at least three additional languages beyond its original language.
+The chatbot should be able to detect the user's language automatically, switch between languages seamlessly, and provide culturally appropriate responses.
+Additionally, implement advanced language processing features to enhance the chatbot's understanding and generation capabilities across all supported languages.
+
+How your chatbot meets it:
+
+Language Support: Uses Google Gemini API which supports 100+ languages (well beyond the required 3 additional languages).
+
+Automatic Language Detection: Gemini automatically detects the user’s input language without extra code.
+
+Seamless Switching: Can take inputs in different languages in consecutive messages and respond appropriately each time.
+
+Culturally Appropriate Responses: Prompting explicitly instructs Gemini to respond with culturally aware phrasing.
+
+Advanced NLP Features:
+
+Handles text chat, image analysis, and simulated image generation.
+
+Multimodal input support.
+
+Can be extended for summarization, sentiment analysis, and more with Gemini’s capabilities.

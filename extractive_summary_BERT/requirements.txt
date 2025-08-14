@@ -1,0 +1,8 @@
+nltk
+sentence-transformers
+numpy
+networkx
+reportlab
+rouge-score
+scikit-learn
+PyMuPDF

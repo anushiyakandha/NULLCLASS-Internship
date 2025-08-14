@@ -1,0 +1,15 @@
+
+
+Confusion Matrix:
+[[51 22]
+ [ 3 17]]
+
+Precision: 43.59%
+Recall: 85.00%
+F1 Score: 57.63%
+###################Accuracy: 73.12%##########
+
+ROUGE-1: 63.85%
+ROUGE-L: 21.64%
+
+

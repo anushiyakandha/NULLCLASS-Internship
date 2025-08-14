@@ -1,0 +1,59 @@
+ Functional Requirements
+Text Chat
+
+Use Gemini (simulated PaLM) to handle conversational text.
+
+Respond intelligently to user input.
+
+Image Analysis
+
+Accept uploaded images.
+
+Use Gemini’s multimodal model to analyze images.
+
+Provide textual insights about the image.
+
+Image Generation (Simulated)
+
+Accept text prompts describing images.
+
+Return a simulated image output (text placeholder).
+
+Integrate this output in the chat interface seamlessly with text responses.
+
+Multi-modal Integration
+
+Text and image inputs/outputs must work in the same interface.
+
+Users should be able to switch between chat, image analysis, and image generation.
+
+2️⃣ Technical Requirements
+Environment
+
+Python 3.x
+
+Streamlit for the web interface
+
+Google Generative AI (google-generativeai) for Gemini/PaLM simulation
+
+PIL (Pillow) for handling images
+
+Requests library for API calls
+
+Files to Submit
+
+app.py (main chatbot implementation)
+
+requirements.txt (all Python dependencies)
+
+Optional .ipynb if you train models (not required here as Gemini is pre-trained)
+
+Interface
+
+Streamlit UI with 3 modes:
+
+Text Chat
+
+Image Analysis
+
+Image Generation (Simulated)
